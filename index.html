@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f8">
+  <meta name="description" content="SMD CAR Store — ඔබේ ඊළඟ ගමනට ගැළපෙන වාහනය සොයාගන්න." data-i18n-meta="meta.home">
+  <title data-i18n-title="title.home">SMD CAR Store | ඔබේ ඊළඟ වාහනය</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="ප්‍රධාන මෙනුව" data-i18n-aria="nav.label">
+      <a class="brand" href="index.html" aria-label="SMD CAR Store මුල් පිටුව" data-i18n-aria="nav.brand">
+        <span class="brand-mark">SMD<span>·</span></span>
+        <span class="brand-caption" data-i18n="brand.caption">CAR STORE · DRIVE WITH CONFIDENCE</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span data-i18n="nav.menu">මෙනුව</span><span aria-hidden="true">☰</span></button>
+      <div class="nav-links" id="primary-nav">
+        <a class="active" href="index.html" data-i18n="nav.home">මුල් පිටුව</a>
+        <a href="product.html" data-i18n="nav.cars">වාහන</a>
+        <a href="guide.html" data-i18n="nav.guide">මිලදී ගැනීමේ මඟපෙන්වීම</a>
+        <a href="gallery.html" data-i18n="nav.gallery">ඡායාරූප / වීඩියෝ</a>
+        <a href="about.html" data-i18n="nav.about">අප ගැන</a>
+        <a href="contact.html" data-i18n="nav.contact">සම්බන්ධ වන්න</a>
+        <a class="button button-small" href="contact.html#order"><span data-i18n="nav.order">වාහනයක් විමසන්න</span><span aria-hidden="true">↗</span></a>
+        <div class="theme-switch" role="group" aria-label="පෙනුම තෝරන්න" data-i18n-aria="theme.group">
+          <button type="button" data-theme-choice="dark" aria-pressed="false" data-i18n="theme.dark">අඳුරු</button>
+          <button type="button" data-theme-choice="light" aria-pressed="true" data-i18n="theme.light">ආලෝක</button>
+        </div>
+        <div class="language-picker">
+          <button class="button button-small language-toggle" id="language-toggle" type="button" aria-expanded="false" aria-controls="language-options" aria-label="භාෂාව වෙනස් කරන්න" data-i18n-aria="language.label"><span data-i18n="language.label">භාෂාව</span><span aria-hidden="true">⌄</span></button>
+          <div class="language-options" id="language-options" hidden>
+            <button type="button" data-language="en" lang="en">English</button>
+            <button type="button" data-language="si" lang="si">සිංහල</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero car-hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="home.kicker">SMD CAR STORE · ඔබේ ගමනට</span></p>
+        <h1 data-i18n="home.title">ඔබේ ඊළඟ ගමනට,<br><em>ගැළපෙන වාහනය.</em></h1>
+        <p class="hero-lede" data-i18n="home.lede">ඔබ සොයන වාහනය තෝරාගැනීමේ සිට මිලදී ගැනීම දක්වා විශ්වාසයෙන් ඉදිරියට යන්න. ඔබේ අවශ්‍යතාවයට ගැළපෙන තේරීමක් සොයාගැනීමට SMD CAR Store සමඟ කතා කරන්න.</p>
+        <div class="hero-actions">
+          <a class="button" href="product.html"><span data-i18n="home.viewCars">වාහන වර්ග බලන්න</span><span aria-hidden="true">→</span></a>
+          <a class="text-link" href="contact.html#order"><span data-i18n="home.contactLink">අපෙන් විමසන්න</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✦</span><span data-i18n="home.availability">දැනට ඇති වාහන සහ මිල ගණන් සඳහා අප හා සම්බන්ධ වන්න.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap">
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=88" alt="නවීන මෝටර් රථයක්" data-i18n-alt="home.heroAlt" fetchpriority="high">
+          <div class="hero-image-wash"></div>
+          <div class="hero-image-tag"><span class="tag-dot"></span><span data-i18n="home.imageTag">ඔබේ ඊළඟ ගමන මෙතැනින්</span></div>
+          <div class="hero-stamp"><span>SMD</span><small>CAR STORE</small></div>
+        </div>
+        <div class="image-caption"><span>01 / SMD</span><span data-i18n="home.imageCaption">ඔබේ මීළඟ ගමනට සූදානම්</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="section-shell trust-grid">
+        <article class="trust-item"><span class="trust-icon" aria-hidden="true">01</span><div><h2 data-i18n="home.trust1Title">ඔබට ගැළපෙන තේරීම</h2><p data-i18n="home.trust1Text">ඔබේ ගමන් රටාවට සහ අවශ්‍යතාවයට ගැළපෙන වාහන වර්ග සොයාගන්න.</p></div></article>
+        <article class="trust-item"><span class="trust-icon" aria-hidden="true">02</span><div><h2 data-i18n="home.trust2Title">පැහැදිලි තොරතුරු</h2><p data-i18n="home.trust2Text">වාහන විස්තර, මිල සහ ලබාගත හැකි බව ගැන සෘජුව විමසන්න.</p></div></article>
+        <article class="trust-item"><span class="trust-icon" aria-hidden="true">03</span><div><h2 data-i18n="home.trust3Title">සැලකිලිමත් සහාය</h2><p data-i18n="home.trust3Text">ඔබේ විමසීමේ සිට ඉදිරි පියවර දක්වා අපෙන් සහාය ලබාගන්න.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell vehicle-section">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="home.featuredEyebrow">ශ්‍රී ලංකාවේ ජනප්‍රිය මාදිලි</p><h2 data-i18n="home.featuredTitle">ඔබට ගැළපෙන <em>මාදිලිය සොයාගන්න.</em></h2></div>
+        <a class="text-link" href="product.html"><span data-i18n="home.allVehicles">සියලු වර්ග බලන්න</span><span aria-hidden="true">→</span></a>
+      </div>
+      <div class="vehicle-grid">
+        <a class="vehicle-card" href="product.html#aqua">
+          <div class="vehicle-image"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2024_Toyota_Aqua_X.jpg/960px-2024_Toyota_Aqua_X.jpg" alt="Toyota Aqua හයිබ්‍රිඩ් හැච්බැක් රථය" data-i18n-alt="models.aqua.alt" loading="lazy" decoding="async"><span class="vehicle-number">01</span></div>
+          <div class="vehicle-card-copy"><div><p class="card-kicker" data-i18n="models.aqua.kicker">කොම්පැක්ට් හයිබ්‍රිඩ්</p><h3>Toyota Aqua</h3></div><span class="card-arrow" aria-hidden="true">↗</span><p data-i18n="models.aqua.tagline">නගර ගමන් සඳහා ප්‍රායෝගික කොම්පැක්ට් හයිබ්‍රිඩ් තේරීමක්.</p></div>
+        </a>
+        <a class="vehicle-card" href="product.html#vezel">
+          <div class="vehicle-image"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2021-2024_Honda_Vezel_e-HEV_X.jpg/960px-2021-2024_Honda_Vezel_e-HEV_X.jpg" alt="Honda Vezel e:HEV කොම්පැක්ට් SUV රථය" data-i18n-alt="models.vezel.alt" loading="lazy" decoding="async"><span class="vehicle-number">02</span></div>
+          <div class="vehicle-card-copy"><div><p class="card-kicker" data-i18n="models.vezel.kicker">කොම්පැක්ට් ක්‍රොස්ඕවර්</p><h3>Honda Vezel</h3></div><span class="card-arrow" aria-hidden="true">↗</span><p data-i18n="models.vezel.tagline">වැඩි ඉඩකඩක් සහ උසින් රිය පැදවීමක් කැමති අයට.</p></div>
+        </a>
+        <a class="vehicle-card" href="product.html#prius">
+          <div class="vehicle-image"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2024_Toyota_Prius_Excel_PHEV_-_1987cc_2.0_%28225PS%29_Plug-in_Hybrid_-_Silver_Metallic_-_10-2024%2C_Rear.jpg/960px-2024_Toyota_Prius_Excel_PHEV_-_1987cc_2.0_%28225PS%29_Plug-in_Hybrid_-_Silver_Metallic_-_10-2024%2C_Rear.jpg" alt="Toyota Prius plug-in hybrid රථය" data-i18n-alt="models.prius.alt" loading="lazy" decoding="async"><span class="vehicle-number">03</span></div>
+          <div class="vehicle-card-copy"><div><p class="card-kicker" data-i18n="models.prius.kicker">හයිබ්‍රිඩ් ලිෆ්ට්බැක්</p><h3>Toyota Prius</h3></div><span class="card-arrow" aria-hidden="true">↗</span><p data-i18n="models.prius.tagline">හයිබ්‍රිඩ් තාක්ෂණය සහ හැච්බැක් පහසුව එකට.</p></div>
+        </a>
+      </div>
+      <p class="inventory-note"><span aria-hidden="true">✦</span><span data-i18n="home.stockNote">මෙහි දැක්වෙන්නේ වාහන වර්ග පමණි. දැනට ඇති stock එක සහ මිල ගණන් වෙනස් විය හැක.</span></p>
+    </section>
+
+    <section class="quote-band">
+      <div class="section-shell quote-inner"><span class="quote-mark" aria-hidden="true">“</span><p data-i18n="home.quote">හොඳ ගමනක් ආරම්භ වෙන්නේ හොඳ තේරීමකින්.</p><span class="quote-line"></span><span class="quote-signature">SMD CAR STORE</span></div>
+    </section>
+
+    <section class="section-shell closing-cta">
+      <div><p class="eyebrow" data-i18n="home.ctaEyebrow">ඔබේ ඊළඟ වාහනය ගැන කතා කරමු</p><h2 data-i18n="home.ctaTitle">ඔබ සොයන වාහනය අපට කියන්න.</h2><p data-i18n="home.ctaText">ඔබේ අවශ්‍යතාවය සහ අයවැය ගැන පණිවිඩයක් එවන්න. අපි ඔබට ගැළපෙන විකල්ප ගැන කතා කරමු.</p></div>
+      <a class="button" href="contact.html#order"><span data-i18n="home.ctaButton">වාහනයක් විමසන්න</span><span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="section-shell footer-inner">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">SMD<span>·</span></span><span class="brand-caption" data-i18n="brand.caption">CAR STORE · DRIVE WITH CONFIDENCE</span></a>
+    <p data-i18n="footer.tagline">ඔබේ ගමනට විශ්වාසය.</p>
+    <div class="footer-links"><a href="product.html" data-i18n="nav.cars">වාහන</a><a href="guide.html" data-i18n="nav.guide">මිලදී ගැනීමේ මඟපෙන්වීම</a><a href="gallery.html" data-i18n="nav.gallery">ඡායාරූප / වීඩියෝ</a><a href="about.html" data-i18n="nav.about">අප ගැන</a><a href="contact.html" data-i18n="nav.contact">සම්බන්ධ වන්න</a></div>
+    <small>© <span data-year></span> SMD CAR Store. <span data-i18n="footer.rights">සියලු හිමිකම් ඇවිරිණි.</span></small>
+  </div></footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title description">
+  <title id="title">KDJ Cream jar illustration</title>
+  <desc id="description">An ivory cosmetic jar with an olive label and gold lid.</desc>
+  <defs>
+    <linearGradient id="lid" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d5c79e"/>
+      <stop offset=".48" stop-color="#b59b68"/>
+      <stop offset="1" stop-color="#8f7951"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" x2="1">
+      <stop offset="0" stop-color="#e8e4d8"/>
+      <stop offset=".22" stop-color="#fffdf5"/>
+      <stop offset=".78" stop-color="#f8f5e9"/>
+      <stop offset="1" stop-color="#d8d4c8"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="17" flood-color="#303629" flood-opacity=".17"/>
+    </filter>
+  </defs>
+  <ellipse cx="260" cy="438" rx="151" ry="25" fill="#43513c" opacity=".12"/>
+  <g filter="url(#shadow)">
+    <rect x="150" y="146" width="220" height="52" rx="11" fill="url(#lid)"/>
+    <path d="M162 164h196M162 174h196M162 184h196" stroke="#e0d3ad" stroke-opacity=".46" stroke-width="2"/>
+    <path d="M138 206q0-12 13-12h218q13 0 13 12v175q0 31-31 31H169q-31 0-31-31z" fill="url(#jar)"/>
+    <path d="M138 230h244v111H138z" fill="#485944"/>
+    <path d="M158 230h16v111h-16z" fill="#fff" opacity=".08"/>
+    <text x="260" y="278" text-anchor="middle" fill="#fbf8ed" font-family="Georgia,serif" font-size="33" letter-spacing="3">K·DJ</text>
+    <path d="M212 292h96" stroke="#bca876" stroke-width="1.5"/>
+    <text x="260" y="315" text-anchor="middle" fill="#e9e5d7" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">KDJ CREAM</text>
+    <circle cx="250" cy="370" r="2" fill="#b49b68"/>
+    <circle cx="260" cy="370" r="2" fill="#b49b68"/>
+    <circle cx="270" cy="370" r="2" fill="#b49b68"/>
+    <path d="M157 209q0-5 5-5h5v190h-4q-6 0-6-7z" fill="#fff" opacity=".48"/>
+  </g>
+  <circle cx="390" cy="146" r="36" fill="#e4e6d9"/>
+  <path d="M390 126v40m-20-20h40m-34-14 28 28m0-28-28 28" stroke="#8b967f" stroke-width="1.5"/>
+</svg>

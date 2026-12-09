@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f8">
+  <meta name="description" content="SMD CAR Store — ඔබ සොයන වාහනය ගැන අපෙන් විමසන්න." data-i18n-meta="meta.contact">
+  <title data-i18n-title="title.contact">සම්බන්ධ වන්න | SMD CAR Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav-shell" aria-label="ප්‍රධාන මෙනුව" data-i18n-aria="nav.label">
+    <a class="brand" href="index.html" aria-label="SMD CAR Store මුල් පිටුව" data-i18n-aria="nav.brand"><span class="brand-mark">SMD<span>·</span></span><span class="brand-caption" data-i18n="brand.caption">CAR STORE · DRIVE WITH CONFIDENCE</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span data-i18n="nav.menu">මෙනුව</span><span aria-hidden="true">☰</span></button>
+    <div class="nav-links" id="primary-nav">
+      <a href="index.html" data-i18n="nav.home">මුල් පිටුව</a><a href="product.html" data-i18n="nav.cars">වාහන</a><a href="guide.html" data-i18n="nav.guide">මිලදී ගැනීමේ මඟපෙන්වීම</a><a href="gallery.html" data-i18n="nav.gallery">ඡායාරූප / වීඩියෝ</a><a href="about.html" data-i18n="nav.about">අප ගැන</a><a class="active" href="contact.html" data-i18n="nav.contact">සම්බන්ධ වන්න</a>
+      <a class="button button-small" href="#order"><span data-i18n="nav.order">වාහනයක් විමසන්න</span><span aria-hidden="true">↗</span></a>
+      <div class="theme-switch" role="group" aria-label="පෙනුම තෝරන්න" data-i18n-aria="theme.group"><button type="button" data-theme-choice="dark" aria-pressed="false" data-i18n="theme.dark">අඳුරු</button><button type="button" data-theme-choice="light" aria-pressed="true" data-i18n="theme.light">ආලෝක</button></div>
+      <div class="language-picker"><button class="button button-small language-toggle" id="language-toggle" type="button" aria-expanded="false" aria-controls="language-options" aria-label="භාෂාව වෙනස් කරන්න" data-i18n-aria="language.label"><span data-i18n="language.label">භාෂාව</span><span aria-hidden="true">⌄</span></button><div class="language-options" id="language-options" hidden><button type="button" data-language="en" lang="en">English</button><button type="button" data-language="si" lang="si">සිංහල</button></div></div>
+    </div>
+  </nav></header>
+  <main>
+    <section class="contact-hero section-shell">
+      <p class="eyebrow breadcrumb"><a href="index.html" data-i18n="nav.home">මුල් පිටුව</a><span aria-hidden="true">/</span><span data-i18n="nav.contact">සම්බන්ධ වන්න</span></p>
+      <div class="contact-title"><div><p class="eyebrow" data-i18n="contact.kicker">SMD CAR STORE · අප හා කතා කරන්න</p><h1 data-i18n="contact.title">ඔබ සොයන වාහනය<br><em>අපට කියන්න.</em></h1></div><p data-i18n="contact.lede">වාහන වර්ගය, අයවැය හෝ දැනට ඇති stock එක ගැන දැනගන්න පහත පණිවිඩය යොමු කරන්න.</p></div>
+    </section>
+    <section class="section-shell contact-layout" id="order">
+      <div class="contact-card">
+        <p class="eyebrow" data-i18n="contact.formEyebrow">ඔබේ විමසීම</p><h2 data-i18n="contact.formTitle">අපි ඔබට සහාය වෙන්නම්.</h2>
+        <form id="order-form">
+          <label for="customer-name" data-i18n="contact.nameLabel">ඔබේ නම</label>
+          <input id="customer-name" name="name" autocomplete="name" required placeholder="නම ඇතුළත් කරන්න" data-i18n-placeholder="contact.namePlaceholder">
+          <label for="customer-phone" data-i18n="contact.phoneLabel">දුරකථන අංකය</label>
+          <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required placeholder="07X XXX XXXX" data-i18n-placeholder="contact.phonePlaceholder">
+          <label for="customer-message" data-i18n="contact.messageLabel">ඔබ සොයන වාහනය ගැන</label>
+          <textarea id="customer-message" name="message" rows="5" required placeholder="වාහන වර්ගය, අයවැය හෝ ඔබේ ප්‍රශ්නය ලියන්න..." data-i18n-placeholder="contact.messagePlaceholder"></textarea>
+          <button class="button" type="submit"><span data-i18n="contact.submit">විමසීම සකස් කරන්න</span><span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <aside class="contact-aside">
+        <div class="contact-aside-art"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85" alt="SMD CAR Store වෙතින් වාහන විමසීමක්" data-i18n-alt="contact.imageAlt" loading="lazy"><span class="aside-stamp">SMD<br>CAR STORE</span></div>
+        <p class="eyebrow">YOUR NEXT JOURNEY</p><h3 data-i18n="contact.asideTitle">විමසීමක් තිබේද?</h3>
+        <p data-i18n="contact.asideText">ඔබ සොයන වාහන වර්ගය, අයවැය සහ අවශ්‍යතා ගැන අපට දන්වන්න. අපි ඔබට ගැළපෙන විකල්ප ගැන කතා කරමු.</p>
+        <div class="contact-smallprint"><span aria-hidden="true">✦</span><span data-i18n="contact.smallprint">මිල සහ ලබාගත හැකි බව තහවුරු කරගැනීමට පෙර අප හා සම්බන්ධ වන්න.</span></div>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="section-shell footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">SMD<span>·</span></span><span class="brand-caption" data-i18n="brand.caption">CAR STORE · DRIVE WITH CONFIDENCE</span></a><p data-i18n="footer.tagline">ඔබේ ගමනට විශ්වාසය.</p><div class="footer-links"><a href="product.html" data-i18n="nav.cars">වාහන</a><a href="guide.html" data-i18n="nav.guide">මිලදී ගැනීමේ මඟපෙන්වීම</a><a href="gallery.html" data-i18n="nav.gallery">ඡායාරූප / වීඩියෝ</a><a href="about.html" data-i18n="nav.about">අප ගැන</a><a href="contact.html" data-i18n="nav.contact">සම්බන්ධ වන්න</a></div><small>© <span data-year></span> SMD CAR Store. <span data-i18n="footer.rights">සියලු හිමිකම් ඇවිරිණි.</span></small></div></footer>
+</body>
+</html>
